@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addons>
+<addon id="repository.nexusbackup" name="NEXUS BACKUP Repository" version="1.0.0" provider-name="NEXUS BACKUP">
+  <extension point="xbmc.addon.repository" name="NEXUS BACKUP Repository">
+    <dir>
+      <info compressed="false">https://786khurramq.github.io/nexus-backup/repo/addons.xml</info>
+      <checksum>https://786khurramq.github.io/nexus-backup/repo/addons.xml.md5</checksum>
+      <datadir zip="true">https://786khurramq.github.io/nexus-backup/repo/</datadir>
+    </dir>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Updates for NEXUS BACKUP</summary>
+    <description lang="en_GB">Install this once and Kodi keeps NEXUS BACKUP up to date automatically.</description>
+    <platform>all</platform>
+    <license>GPL-2.0-or-later</license>
+    <assets>
+      <icon>icon.png</icon>
+    </assets>
+  </extension>
+</addon>
+<addon id="script.nexusbackup" name="NEXUS BACKUP" version="0.9.0" provider-name="NEXUS BACKUP">
+  <requires>
+    <import addon="xbmc.python" version="3.0.1"/>
+    <import addon="script.module.pycryptodome" version="3.4.3" optional="true"/>
+  </requires>
+  <extension point="xbmc.python.script" library="default.py">
+    <provides>executable</provides>
+  </extension>
+  <extension point="xbmc.service" library="service.py"/>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Backup, restore, sync and migration for Kodi</summary>
+    <description lang="en_GB">NEXUS BACKUP keeps safe, verified copies of your Kodi setup: settings, favourites, sources, add-ons and their log-ins, your skin, library and keymaps. Keep backups on the box, on a USB drive, or encrypted in your own Google Drive (connect by scanning a QR code). Restore safely with a safety copy and automatic undo, keep several boxes in sync, set up a new box from an old one, and let backups run by themselves. Built for Android TV boxes such as the Nvidia Shield and MINIX. A step-by-step guide is built in (Help and guide).</description>
+    <disclaimer lang="en_GB">Release candidate. Restore only changes Kodi after you confirm, and always makes a safety copy first. Keep your vault passphrase and recovery key safe: nobody else can open your encrypted backups.</disclaimer>
+    <platform>all</platform>
+    <license>GPL-2.0-or-later</license>
+    <website>https://786khurramq.github.io/nexus-backup/</website>
+    <assets>
+      <icon>icon.png</icon>
+      <fanart>fanart.jpg</fanart>
+    </assets>
+    <news>0.9.0 (release candidate) - New NEXUS home screen with live status, help on every item (Menu/Info key) and a simple-list option. Security review fixes. Earlier: delete backups and keep-newest rule, LATEST tag, compare/check/archives (0.8); pause, resume and cancel uploads, live upload progress, PC Uploader (0.8.1-0.8.3); automatic backups and background uploads (0.7). Full history: CHANGELOG.md.</news>
+  </extension>
+</addon>
+</addons>
