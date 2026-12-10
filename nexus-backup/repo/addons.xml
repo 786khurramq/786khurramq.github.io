@@ -18,7 +18,7 @@
     </assets>
   </extension>
 </addon>
-<addon id="script.nexusbackup" name="NEXUS BACKUP" version="0.9.5" provider-name="NEXUS BACKUP">
+<addon id="script.nexusbackup" name="NEXUS BACKUP" version="0.9.7" provider-name="NEXUS BACKUP">
   <requires>
     <import addon="xbmc.python" version="3.0.1"/>
     <import addon="script.module.pycryptodome" version="3.4.3" optional="true"/>
@@ -38,12 +38,11 @@
       <icon>icon.png</icon>
       <fanart>fanart.jpg</fanart>
     </assets>
-    <news>0.9.5 - A stalled upload is detected and reconnected automatically; new Google Drive > Test connection and upload speed shows the real speed or exactly where uploads stop.
-0.9.4 - Backups and uploads to Google Drive no longer appear frozen: the screen shows each part being sent and any retries, Cancel always works, and parts get smaller on a shaky connection (Wi-Fi/VPN).
-0.9.3 - Much faster uploads to Google Drive (reused connections, larger parts, encryption and upload at the same time, no time wasted compressing already-compressed files).
-0.9.2 - Easier-to-read home screen; choose your own menu text, status text and highlight colours in Appearance.
-0.9.1 - Appearance: choose how see-through the home screen is (solid by default). A Backups folder in Google Drive and on USB lists every backup by device and date.
-0.9.0 (release candidate) - New NEXUS home screen with live status, help on every item (Menu/Info key) and a simple-list option. Security review fixes. Earlier: delete backups and keep-newest rule, LATEST tag, compare/check/archives (0.8); pause, resume and cancel uploads, live upload progress, PC Uploader (0.8.1-0.8.3); automatic backups and background uploads (0.7). Full history: CHANGELOG.md.</news>
+    <news>0.9.7 - Tidier vault folders: only Backups and data (plus a README) at the top; older vaults are tidied automatically when opened, without uploading anything again. Update every box.
+0.9.6 - A backup no longer stands still on a database another add-on keeps writing to (e.g. TMDb Helper).
+0.9.5 - Stalled uploads are reconnected automatically; Google Drive > Test connection and upload speed.
+0.9.3-0.9.4 - Much faster, never-frozen uploads to Google Drive.
+0.9.0-0.9.2 - New home screen with your own colours, security review. Full history: CHANGELOG.md.</news>
   </extension>
 </addon>
 </addons>
