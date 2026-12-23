@@ -18,7 +18,7 @@
     </assets>
   </extension>
 </addon>
-<addon id="script.nexusbackup" name="NEXUS BACKUP" version="0.9.7" provider-name="NEXUS BACKUP">
+<addon id="script.nexusbackup" name="NEXUS BACKUP" version="0.9.9" provider-name="NEXUS BACKUP">
   <requires>
     <import addon="xbmc.python" version="3.0.1"/>
     <import addon="script.module.pycryptodome" version="3.4.3" optional="true"/>
@@ -38,7 +38,9 @@
       <icon>icon.png</icon>
       <fanart>fanart.jpg</fanart>
     </assets>
-    <news>0.9.7 - Tidier vault folders: only Backups and data (plus a README) at the top; older vaults are tidied automatically when opened, without uploading anything again. Update every box.
+    <news>0.9.9 - A saved USB vault that shows "not reachable" now gives choices (look again, show why, set up new, forget) and is found automatically if the drive comes back under a different name.
+0.9.8 - USB drives: NEXUS lists your drives with size and free space, works with Android 11+ rules (uses Kodi's own folder on the drive when needed) and explains read-only (NTFS) or full drives.
+0.9.7 - Tidier vault folders: only Backups and data (plus a README) at the top; older vaults are tidied automatically when opened, without uploading anything again. Update every box.
 0.9.6 - A backup no longer stands still on a database another add-on keeps writing to (e.g. TMDb Helper).
 0.9.5 - Stalled uploads are reconnected automatically; Google Drive > Test connection and upload speed.
 0.9.3-0.9.4 - Much faster, never-frozen uploads to Google Drive.
